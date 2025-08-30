@@ -1,0 +1,22 @@
+.__box_success {
+    background-color: #7dffbe;
+    width: 400px;
+    border-radius: 4px;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    border: 2px solid #00ea52;
+    color: #008930;
+}
+
+
+.__box_error {
+    background-color: #ff7d7d;
+    width: 400px;
+    border-radius: 4px;
+    padding: 10px;
+    text-align: center;
+    font-weight: bold;
+    border: 2px solid #ea0000;
+    color: #890000;
+}

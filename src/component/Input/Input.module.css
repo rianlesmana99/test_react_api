@@ -1,0 +1,17 @@
+.__input {
+    border: 1px solid rgb(189, 189, 189);
+    padding: 10px 5px;
+    border-radius: 4px;
+    transition: all 100ms;
+}
+
+.__input:focus {
+    outline:4px solid rgba(135, 207, 235, 0.556);
+}
+
+.__input_group {
+    margin-bottom: 20px;
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
